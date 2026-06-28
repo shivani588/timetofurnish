@@ -101,6 +101,13 @@
         "optimize-autoloader": true,
         "allow-plugins": {
             "symfony/thanks": true
+        },
+        "policy": {
+            "advisories": {
+                "ignore": [
+                    "PKSA-4g5g-4rkv-myqs"
+                ]
+            }
         }
     },
     "minimum-stability": "dev",
